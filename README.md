@@ -41,7 +41,7 @@ Engineering.
 
 ## 🚀 Live Demo
 
-🔗 [Try it live](PASTE_YOUR_DEPLOYED_STREAMLIT_URL_HERE)
+🔗 [Try it live](https://panda-life-os-wellbeing-dashboard-lkkncs5wyfattjvxvytt7p.streamlit.app)
 
 ## Run locally
 
